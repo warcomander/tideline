@@ -6,7 +6,8 @@
 // mark splashes the tide higher over the rest, drowned differences drift and surface elsewhere,
 // and the low hiding places must be cleared first. Twelve harbours, six tides, seventy-two
 // painted scenes, 840 differences, twelve change kinds, twelve keepers, 216 stars, a priced
-// sandbag/hint/press-on call, a drown forecast, a drift forecast, and a drowned bell to raise.
+// sandbag/hint/press-on call, a drown forecast, a drift forecast, a bell toll that flashes one
+// hiding zone, a keeper who throws a free sandbag at 75% tide, and a drowned bell to raise.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
